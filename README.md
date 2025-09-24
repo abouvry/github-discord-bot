@@ -15,8 +15,6 @@ Work in progress
   - Recent pull requests
   - Latest commits
 
-> _Note: Customize this section based on the actual commands implemented in `index.js`._
-
 ---
 
 ## Requirements
@@ -74,12 +72,7 @@ You can use bot commands like:
 
 ## Production Deployment
 
-You can deploy this bot on any server or cloud service (Heroku, VPS, etc.)
-
-Tips:
-- Use a process manager like PM2 to keep the bot running
-- Set up environment variables securely
-- Optionally, use a scheduler to restart or monitor crashes
+You can deploy this bot on any server or cloud service
 
 ---
 
@@ -102,4 +95,5 @@ This project is open-source
 ## Acknowledgments
 
 Thanks for checking out this project! Feel free to contribute, report issues, or suggest new features.
+
 
